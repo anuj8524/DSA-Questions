@@ -30,6 +30,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anuj8524/DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
@@ -39,6 +40,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/anuj8524/DSA-Questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/anuj8524/DSA-Questions/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/anuj8524/DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
@@ -46,6 +48,7 @@
 | ------- |
 | [0061-rotate-list](https://github.com/anuj8524/DSA-Questions/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/anuj8524/DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
@@ -86,6 +89,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anuj8524/DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 ## Greedy
 |  |
 | ------- |
