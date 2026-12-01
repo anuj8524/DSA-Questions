@@ -17,6 +17,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0022-generate-parentheses) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/anuj8524/DSA-Questions/tree/master/1544-make-the-string-great) |
 | [2000-reverse-prefix-of-word](https://github.com/anuj8524/DSA-Questions/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anuj8524/DSA-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -90,6 +91,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anuj8524/DSA-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3174-clear-digits](https://github.com/anuj8524/DSA-Questions/tree/master/3174-clear-digits) |
 ## Quicksort
@@ -112,4 +114,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0022-generate-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 <!---LeetCode Topics End-->
