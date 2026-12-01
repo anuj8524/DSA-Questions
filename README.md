@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
@@ -33,6 +34,7 @@
 | [0141-linked-list-cycle](https://github.com/anuj8524/DSA-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
 |  |
@@ -84,6 +86,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
@@ -135,6 +138,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -148,4 +152,12 @@
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
