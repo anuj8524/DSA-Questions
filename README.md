@@ -12,6 +12,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anuj8524/DSA-Questions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anuj8524/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -139,4 +140,12 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
+## Sliding Window
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->
