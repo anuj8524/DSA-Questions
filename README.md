@@ -68,6 +68,7 @@
 | [0002-add-two-numbers](https://github.com/anuj8524/DSA-Questions/tree/master/0002-add-two-numbers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anuj8524/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/anuj8524/DSA-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | ------- |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/anuj8524/DSA-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Simulation
 |  |
 | ------- |
