@@ -43,6 +43,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -53,6 +54,7 @@
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/anuj8524/DSA-Questions/tree/master/2000-reverse-prefix-of-word) |
 ## Stack
 |  |
