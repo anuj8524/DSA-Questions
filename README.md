@@ -18,6 +18,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0022-generate-parentheses) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -62,6 +63,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
@@ -130,6 +132,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0022-generate-parentheses) |
 ## Bit Manipulation
 |  |
