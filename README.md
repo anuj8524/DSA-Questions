@@ -8,6 +8,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0496-next-greater-element-i](https://github.com/anuj8524/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/anuj8524/DSA-Questions/tree/master/0735-asteroid-collision) |
@@ -43,6 +44,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/anuj8524/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
 |  |
@@ -73,6 +75,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/anuj8524/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/anuj8524/DSA-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
@@ -136,6 +139,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/anuj8524/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
 ## Dynamic Programming
 |  |
