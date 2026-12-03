@@ -12,6 +12,7 @@
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
+| [2073-time-needed-to-buy-tickets](https://github.com/anuj8524/DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anuj8524/DSA-Questions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -115,6 +116,7 @@
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [2073-time-needed-to-buy-tickets](https://github.com/anuj8524/DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anuj8524/DSA-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/anuj8524/DSA-Questions/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/anuj8524/DSA-Questions/tree/master/3174-clear-digits) |
@@ -169,4 +171,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/anuj8524/DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
