@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
@@ -41,6 +42,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
 |  |
@@ -61,6 +63,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anuj8524/DSA-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
+| [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
@@ -97,6 +100,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
@@ -189,4 +193,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/anuj8524/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
