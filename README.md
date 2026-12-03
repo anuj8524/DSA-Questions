@@ -7,6 +7,7 @@
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
@@ -93,6 +94,7 @@
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Floyd's Cycle Finding Algorithm
@@ -104,6 +106,7 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/anuj8524/DSA-Questions/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/anuj8524/DSA-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Simulation
@@ -144,6 +147,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anuj8524/DSA-Questions/tree/master/0169-majority-element) |
+| [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
