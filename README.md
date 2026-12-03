@@ -9,6 +9,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/anuj8524/DSA-Questions/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/anuj8524/DSA-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [1051-height-checker](https://github.com/anuj8524/DSA-Questions/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/anuj8524/DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
@@ -70,6 +71,7 @@
 | [0020-valid-parentheses](https://github.com/anuj8524/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/anuj8524/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/anuj8524/DSA-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/anuj8524/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anuj8524/DSA-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -116,6 +118,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/anuj8524/DSA-Questions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/anuj8524/DSA-Questions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/anuj8524/DSA-Questions/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/anuj8524/DSA-Questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2073-time-needed-to-buy-tickets](https://github.com/anuj8524/DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
