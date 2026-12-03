@@ -16,6 +16,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anuj8524/DSA-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anuj8524/DSA-Questions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anuj8524/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -87,6 +88,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/anuj8524/DSA-Questions/tree/master/0002-add-two-numbers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anuj8524/DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anuj8524/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/anuj8524/DSA-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Sorting
@@ -159,6 +161,7 @@
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/anuj8524/DSA-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -175,4 +178,12 @@
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/anuj8524/DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
+## Enumeration
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/anuj8524/DSA-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
